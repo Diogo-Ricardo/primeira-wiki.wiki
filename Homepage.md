@@ -32,6 +32,45 @@ Pode-se "misturar" símbolos diferentes na mesma lista, mas o mais "comum" é us
 1. Cebolas
 2. Batatas
 3. Ovos
-  3.1. cozidos
-  3.2. crus
+  1. cozidos
+  2. crus
 
+## Formatação
+
+* _itálico_, escrevendo o texto entre dois _
+* **negrito**, utilizando dois ** no início e dois ** no fim
+* ~~rasurado~~, é obtido usando dois ~~ no início e dois ~~ no fim
+* ``fonte monoespaçada``, com dois acentos graves tanto no início como no fim
+
+## Citação de texto
+
+> To be or not to be
+>
+> --William Shakespeare
+
+## Código
+
+Caso queiram escrever um "bocado" de código na mesma linha `print("Hello World")` usar um acento grave no início e no fim 
+
+Se for necessário uma listagem de código deve-se usar três `
+
+```python
+if __name__ == '__main__':
+    print("Hello World")
+```
+
+## Links
+
+* [UAlg](https://ualg.pt)
+* Um link para o ficheiro [README](../) no mesmo repositório
+* Link para outra página do mesmo wiki: **TODO**
+
+### Links de referência
+
+O link para a [Universidade do Algarve][ualg], ou para o [Github][i], ou para o [Google][google]
+
+[ualg]: https://ualg.pt
+[google]: https://google.com
+[i]: https://github.com
+
+## Imagens
