@@ -79,8 +79,7 @@ O link para a [Universidade do Algarve][ualg], ou para o [Github][i], ou para o 
 
 Imagens é como se fossem links, para com um ! no início
 
-![Estudar onde é bom viver]
-(https://www.ualg.pt/sites/default/files/inline-images/estudar_3.png)
+![Estudar onde é bom viver](https://www.ualg.pt/sites/default/files/inline-images/estudar_3.png)
 
 
 
