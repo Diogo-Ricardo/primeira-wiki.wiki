@@ -73,4 +73,14 @@ O link para a [Universidade do Algarve][ualg], ou para o [Github][i], ou para o 
 [google]: https://google.com
 [i]: https://github.com
 
+[Voltar ao início](#Homepage)
+
 ## Imagens
+
+Imagens é como se fossem links, para com um ! no início
+
+![Estudar onde é bom viver]
+(https://www.ualg.pt/sites/default/files/inline-images/estudar_3.png)
+
+
+
