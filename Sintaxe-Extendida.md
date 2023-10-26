@@ -31,4 +31,4 @@ Número | Nome | Código Postal | Localidade
 > [!WARNING]
 > Uma nota de aviso
 
-[Ligação à página da Sintaxe básica]()
+[Ligação à página da Sintaxe básica](Sintaxe-Básica)
